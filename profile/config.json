@@ -1,0 +1,50 @@
+{
+  "username": "Minhthanne16",
+  "name": "Minh Than",
+  "role": "Full stack developer who builds cinematic portfolio sites",
+  "location": "Vietnam",
+  "photo": { "path": "profile/photo.jpg", "crop": { "left": 790, "top": 1200, "size": 270 } },
+  "about": [
+    { "when": "today", "text": "Building TOEICMaster (Next.js 16 + ASP.NET Core 10 Clean Architecture) and Tour Guide Agent (SE373)" },
+    { "when": "this week", "text": "Exploring multi-agent orchestration, durable queues, and sandbox isolation (Telegram_Agents)" },
+    { "when": "last month", "text": "Shipped SE310-Project, MayNho personal task & reminder web app, and 3D MediaPipe pose analysis" },
+    { "when": "2024", "text": "Started Software Engineering at UIT with C#, TypeScript, Python, and full-stack web" }
+  ],
+  "stack": ["TypeScript", "JavaScript", "C#", "Python", "React", "Next.js", "Vite", ".NET", "Tailwind CSS", "PostgreSQL", "Redis", "MySQL", "Docker", "Vercel", "Playwright", "Git"],
+  "projects": [
+    {
+      "name": "TOEICMaster-BE",
+      "url": "https://github.com/karasuma-2401/TOEICMaster-BE",
+      "description": "Backend API for TOEIC learning and exam prep built with ASP.NET Core 10, Clean Architecture, CQRS, PostgreSQL, and Redis.",
+      "language": "C#",
+      "tags": ["ASP.NET Core", "Clean Arch", "Redis"]
+    },
+    {
+      "name": "TOEICMaster-FE",
+      "url": "https://github.com/karasuma-2401/TOEICMaster-FE",
+      "description": "Modern TOEIC learning frontend built with Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4, and shadcn/ui.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "React", "Tailwind CSS"]
+    },
+    {
+      "name": "Tour Guide Agent (nhom-41)",
+      "url": "https://github.com/se373agenticengineering/nhom-41",
+      "description": "SE373 Agentic Engineering final project — autonomous Tour Guide AI Agent for smart travel planning and guidance.",
+      "language": "Python",
+      "tags": ["Agentic AI", "LLM", "SE373"]
+    },
+    {
+      "name": "Telegram_Agents",
+      "url": "https://github.com/Minhthanne16/Telegram_Agents",
+      "description": "Autonomous Telegram agent desk with two-plane sandbox isolation, durable PostgreSQL queue, and multi-role orchestration.",
+      "language": "Python",
+      "tags": ["AI Agents", "PostgreSQL", "Sandbox"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "url": "https://github.com/Minhthanne16" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/nh%E1%BA%ADt-minh-th%C3%A2n-5b0232359/" },
+    { "name": "Facebook", "url": "https://www.facebook.com/minh.than.904/" },
+    { "name": "Instagram", "url": "https://www.instagram.com/nh_mih.2/" }
+  ]
+}
