@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 412 commits, 103 prs, 1 issues, 0 stars, 24 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 414 commits, 104 prs, 1 issues, 0 stars, 24 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C# 37.5%, TypeScript 29.8%, Python 7.9%, JavaScript 7.7%, Java 5.7%, Other 11.3%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions: 510 in the last year, current streak 1 days, longest streak 15 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions: 513 in the last year, current streak 2 days, longest streak 15 days"></picture>
 </p>
 
 <p align="center">
